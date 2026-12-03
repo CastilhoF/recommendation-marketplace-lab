@@ -136,4 +136,4 @@ Ainda não há setup do ambiente, build ou testes das aplicações. Cada fase te
 
 ## Uso público
 
-Usar dados fictícios e credenciais locais de demonstração. Não versionar segredos, dados pessoais, dumps sensíveis ou modelos pesados. Documentar origem e licença de datasets. A licença do projeto ainda precisa ser escolhida antes da publicação.
+Usar dados fictícios e credenciais locais de demonstração. Não versionar segredos, dados pessoais, dumps sensíveis ou modelos pesados. Documentar origem e licença de datasets. O projeto usa a [licença MIT](LICENSE), escolhida pelo responsável ao criar o repositório no GitHub.
