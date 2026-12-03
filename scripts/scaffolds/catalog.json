@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "apps": {
+    "storefront": "next-storefront",
+    "commerce": "nest-service",
+    "order": "nest-service",
+    "inventory": "nest-service",
+    "payment": "nest-service",
+    "invoice": "nest-service",
+    "notification": "nest-service",
+    "recommendation": "python-recommendation"
+  },
+  "profiles": {
+    "nest-service": {
+      "directories": [
+        "src/domain/entities",
+        "src/domain/value-objects",
+        "src/domain/events",
+        "src/application/use-cases",
+        "src/application/ports",
+        "src/application/dtos",
+        "src/infrastructure/persistence",
+        "src/infrastructure/messaging",
+        "src/infrastructure/external-services",
+        "src/infrastructure/config",
+        "src/presentation/http",
+        "src/presentation/kafka",
+        "src/bootstrap",
+        "tests/unit",
+        "tests/integration",
+        "tests/contract",
+        "tests/e2e"
+      ]
+    },
+    "python-recommendation": {
+      "directories": [
+        "src/recommendation/domain",
+        "src/recommendation/application/use_cases",
+        "src/recommendation/application/ports",
+        "src/recommendation/application/dtos",
+        "src/recommendation/infrastructure/persistence",
+        "src/recommendation/infrastructure/messaging",
+        "src/recommendation/infrastructure/vector_store",
+        "src/recommendation/infrastructure/ml",
+        "src/recommendation/infrastructure/config",
+        "src/recommendation/presentation/http",
+        "src/recommendation/presentation/kafka",
+        "src/recommendation/bootstrap/jobs",
+        "tests/unit",
+        "tests/integration",
+        "tests/contract",
+        "tests/e2e",
+        "tests/fixtures"
+      ]
+    },
+    "next-storefront": {
+      "directories": [
+        "src/app",
+        "src/features/catalog",
+        "src/features/auth",
+        "src/features/cart",
+        "src/features/checkout",
+        "src/features/recommendations",
+        "src/components",
+        "src/lib",
+        "public",
+        "tests/unit",
+        "tests/integration",
+        "tests/e2e"
+      ]
+    }
+  }
+}
