@@ -1,0 +1,86 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Mapa pessoal e saídas de agentes (contexto público continua versionado)
+/.ia/personal-configs.md
+/.ia/local-backups/
+/.ia/local/
+/.ia/logs/
+/.agents/.cache/
+/current-stage
+
+# Infraestrutura local (preservar configurações e lockfiles versionáveis)
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.turbo/
+.npm/
+.pnpm-store/
+out/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# Dados e artefatos gerados
+/artifacts/
+/data/raw/
+/data/processed/
+/models/
+/checkpoints/
+/apps/*/artifacts/
+/apps/*/data/raw/
+/apps/*/data/processed/
+/apps/*/checkpoints/
+*.parquet
+*.onnx
+*.pt
+*.pth
+*.h5
+*.keras
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# Volumes e saídas locais
+.local/
+volumes/
+*.log
+.DS_Store
+.idea/
+*.swp
+*.swo
+*~
+
+# apps/, .ia/, .agents/ e ia-context/ pertencem a este monorepo.
+# Não copiar as exclusões de checkouts apps/hub-fight-* do integrador.
+# Não ignorar lockfiles de dependências nem schemas/migrações SQL.
+
+personal-configs.md
