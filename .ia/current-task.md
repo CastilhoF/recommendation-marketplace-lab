@@ -1,12 +1,12 @@
 # Tarefa ativa
 
-ID: publish-initial-repository-2026-12-03
-Estado: publicação bloqueada por conexão; preparando commit inicial.
-Objetivo autorizado: commitar o projeto e criar/publicar CastilhoF/recommendation-marketplace-lab como repositório público.
-Escopo: somente este monorepo; sem licença escolhida ou funcionalidades adicionais.
-Git: inicializado em main com identidade local existente.
-Autenticação: mapa pessoal local indica PERSONAL_GH_TOKEN via zsh interativo; valores não registrados.
-Validação: oito testes aprovados, 147/147 arquivos do scaffold, 111 links locais válidos e diff sem erros de whitespace.
-Arquivo pessoal: .ia/personal-configs.md ignorado e fora do índice.
-Bloqueio: gh não conecta a api.github.com mesmo usando a variável configurada; integração confirma conta CastilhoF, mas não oferece criação de repositório.
-Próxima ação: concluir commit local; quando a conexão estiver disponível, criar repositório público e enviar main sem force-push.
+Sem pacote ativo registrado.
+
+Última entrega: publish-initial-repository-2026-12-03, concluída.
+Repositório: https://github.com/CastilhoF/recommendation-marketplace-lab
+Visibilidade: pública; branch main.
+Publicação: arquivos enviados pela integração GitHub após criação do repositório pelo usuário.
+Validação: árvore remota do snapshot igual à local; oito testes e 147 arquivos estruturais previamente conferidos.
+Privacidade: .ia/personal-configs.md e credenciais fora do conteúdo publicado.
+Limitação do ambiente: conexões Git/CLI não resolvem github.com; publicação pela integração.
+Próximo incremento planejado: revisar premissas do modelo e detalhar casos de uso/estados; ver docs/progress.md.

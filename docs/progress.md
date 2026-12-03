@@ -1,5 +1,13 @@
 # Progresso e continuidade
 
+## 2026-12-03 — Publicação inicial concluída
+
+Repositório público: https://github.com/CastilhoF/recommendation-marketplace-lab, branch main.
+
+O usuário criou o repositório e a integração GitHub publicou os 193 arquivos versionados. A árvore remota do snapshot coincide com a árvore local validada. O commit inicial local permanece preservado durante o alinhamento do histórico com os commits criados pela integração.
+
+Mapa pessoal e credenciais ficaram fora da publicação. Nenhuma licença ou funcionalidade adicional foi criada. Git/CLI continuam sem resolução de github.com neste ambiente; o conteúdo foi enviado pela integração.
+
 ## 2026-12-03 — Preparação da publicação inicial
 
 Autorizado criar repositório público pessoal CastilhoF/recommendation-marketplace-lab e publicar o projeto. Git local inicializado em main usando a identidade já configurada.
